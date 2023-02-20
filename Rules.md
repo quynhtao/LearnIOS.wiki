@@ -1,5 +1,3 @@
-1. Hướng dẫn quy tắc viết code
-
 ### Một số nguyên tắc cơ bản
 
 - Khi đặt tên biến, hàm, class ... nên ưu tiên sự rõ ràng hơn sự ngắn gọn và nói lên được ý nghĩa khi sử dụng.
